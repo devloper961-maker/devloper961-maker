@@ -7,11 +7,13 @@ Live product: [lucknowrent.space](https://lucknowrent.space) - owner-direct rent
 ## What I'm building
 
 - **lucknow.rent** - static HTML/JS + Firebase + MapLibre, AEO-ready listing pages, owner-direct only. Live.
-- **Open source** - verified fixes in Hermes Agent, ag-ui, laya, omi, and plunger.
+- **[antigravity-mcp-doctor](https://github.com/devloper961-maker/antigravity-mcp-doctor)** - zero-dependency CLI to find, validate, live-probe and convert MCP configs for Google Antigravity. Listed in [awesome-antigravity-tools](https://github.com/wllzhang/awesome-antigravity-tools/pull/7).
+- **[MCP Consent Ledger](https://github.com/devloper961-maker/MCP-Consent-Ledger)** - Hermes plugin for per-tool MCP permissions (allow / ask / deny) with a hash-chained audit log.
+- **Open source** - merged fixes in laya, omi, and plunger.
 
 ## Merged contributions
 
-Nine merged PRs verified through the GitHub API.
+Nine merged code PRs, checked against the GitHub API on 8 Dec 2026.
 
 | PR | Project | Fix |
 |---|---|---|
@@ -27,7 +29,11 @@ Nine merged PRs verified through the GitHub API.
 
 ## Open for review
 
+- [Hermes Agent #165518](https://github.com/NousResearch/hermes-agent/pull/165518) - add MCP Consent Ledger to the plugin catalog
+- [hermes-webui #9598](https://github.com/nesquena/hermes-webui/pull/9598) - save the composer draft before New Chat replaces it
 - [Hermes Agent #160423](https://github.com/NousResearch/hermes-agent/pull/160423) - Windows inline relaunch wrapper identity
+- [Hermes Agent #136576](https://github.com/NousResearch/hermes-agent/pull/136576) - strip malformed glued reasoning openers
+- [Hermes Agent #120132](https://github.com/NousResearch/hermes-agent/pull/120132) - reject path-traversal ids in the pending store
 - [ag-ui #2812](https://github.com/ag-ui-protocol/ag-ui/pull/2812) - forwarded config in Python LangGraph adapter
 - [claude-code-action #2127](https://github.com/anthropics/claude-code-action/pull/2127) - hidden alt text and nested titles
 - [claude-code-action #2126](https://github.com/anthropics/claude-code-action/pull/2126) - commas inside tool rules

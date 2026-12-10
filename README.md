@@ -13,7 +13,7 @@ Live product: [lucknowrent.space](https://lucknowrent.space) - owner-direct rent
 
 ## Merged contributions
 
-Nine merged code PRs, checked against the GitHub API on 8 Dec 2026.
+Nine merged code PRs, verified against upstream git history on 10 Dec 2026.
 
 | PR | Project | Fix |
 |---|---|---|
@@ -33,7 +33,6 @@ Nine merged code PRs, checked against the GitHub API on 8 Dec 2026.
 - [hermes-webui #9598](https://github.com/nesquena/hermes-webui/pull/9598) - save the composer draft before New Chat replaces it
 - [Hermes Agent #160423](https://github.com/NousResearch/hermes-agent/pull/160423) - Windows inline relaunch wrapper identity
 - [Hermes Agent #136576](https://github.com/NousResearch/hermes-agent/pull/136576) - strip malformed glued reasoning openers
-- [Hermes Agent #120132](https://github.com/NousResearch/hermes-agent/pull/120132) - reject path-traversal ids in the pending store
 - [ag-ui #2812](https://github.com/ag-ui-protocol/ag-ui/pull/2812) - forwarded config in Python LangGraph adapter
 - [claude-code-action #2127](https://github.com/anthropics/claude-code-action/pull/2127) - hidden alt text and nested titles
 - [claude-code-action #2126](https://github.com/anthropics/claude-code-action/pull/2126) - commas inside tool rules
